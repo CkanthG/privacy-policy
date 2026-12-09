@@ -1,52 +1,79 @@
 # Privacy Policy for Telugu Calendar
 
-**Last Updated:** [September 28, 2026]
+**Effective date:** 9 December 2026
+**App:** Telugu Calendar (Android package `com.niha.telugucalendar`)
+**Contact:** [sreekanthgaddoju@gmail.com]
 
-This Privacy Policy applies to the "Telugu Calendar" mobile application (hereby referred to as "the App"), created by Sreekanth Gaddoju (hereby referred to as "we", "us", or "our"). We are committed to protecting your privacy and ensuring you have a positive experience while using our App.
+Telugu Calendar is a free Telugu calendar and panchangam app. This policy explains what information the app uses and what it does not.
 
-This document outlines our policies regarding the collection, use, and disclosure of personal data when you use our App.
+## In short
 
----
+- The app has **no account, no sign-in and no server of ours**. We do not collect your name, phone number, email address or location.
+- The calendar, festival, Rahu Kalam, ritual, mantra and horoscope features all work **on your phone, without the internet**.
+- What you enter (reminders, your place, your rashi) is **stored only on your phone**.
+- The app shows **ads from Google AdMob**. Google may collect certain device information to show ads. See "Advertising" below.
 
-## 1. Information Collection and Use
+## Information stored on your phone
 
-The App itself is designed to be privacy-friendly. **We do not require you to create an account, nor do we intentionally collect personally identifiable information (PII) such as your name, email address, or phone number directly through the App's core functionality.**
+The following stays on your device and is never sent to us:
 
-The App calculates panchangam data locally and uses a public API (FreeAstroAPI) to fetch online updates. The reminders and notes you create are stored entirely locally on your device and are not transmitted to our servers.
+- **Place:** the city you pick, so sunrise and tithi are right for you.
+- **Reminders:** the date, time and note you type, and the rules for repeating reminders.
+- **Rashi:** your chosen Moon sign for the horoscope, and your setting for the daily Rahu Kalam alert.
+- **Birth details:** if you use "Find my rashi", your birth date and time are used once to work out your Moon sign. We keep only the resulting rashi, not the date or time.
 
-However, the App does use third-party services that may collect information used to identify you, primarily for the purpose of serving advertisements.
+Uninstalling the app removes all of this. You can also delete any reminder inside the app.
 
-## 2. Third-Party Services and Advertising (Google AdMob)
+## Permissions the app asks for
 
-To support the ongoing development of this free App, we use Google AdMob to display advertisements. 
+- **Notifications:** to show your reminders and Rahu Kalam alerts.
+- **Alarms and exact alarms:** so reminders arrive at the time you chose.
+- **Run at startup:** so your reminders are set again after the phone restarts.
+- **Internet access:** used only by the advertising service. The app does not need it for any feature.
+- **Advertising ID:** declared because the ads service may use it (see below).
 
-Google AdMob is an advertising service provided by Google LLC. AdMob may collect and use data about your device to serve personalized or non-personalized ads. 
+The app does not ask for access to your contacts, camera, microphone, photos or location.
 
-**Data collected by AdMob may include:**
-*   **Advertising ID:** A unique, user-resettable ID for advertising (such as the Android Advertising ID).
-*   **Usage Data:** Information on how you interact with the App and the ads.
-*   **Device Information:** Device type, operating system version, network information, and coarse location data (if permitted by your device settings) to optimize ad delivery.
+## Advertising
 
-Google's use of this data is governed by their own Privacy Policy. You can learn more about how Google uses information from sites or apps that use their services here:
-[https://policies.google.com/technologies/partner-sites](https://policies.google.com/technologies/partner-sites)
+The app shows ads through **Google AdMob**. AdMob may collect and use information such as your device's advertising ID, IP address, device and app information and ad interactions, to show and measure ads and to prevent fraud. We do not receive this information.
 
-**Opting Out of Personalized Ads:**
-You can opt-out of personalized advertising by visiting your Android device settings:
-`Settings > Google > Ads > Opt out of Ads Personalization` (or similar, depending on your device manufacturer and Android version).
+- In regions that require it (for example the European Economic Area and the United Kingdom), the app asks for your consent before showing personalised ads, using Google's consent tool.
+- You can review or change your ad choices later in **Settings → Ad privacy choices** (where shown).
+- You can also reset or delete your advertising ID in your Android settings.
+- Google's policies: https://policies.google.com/privacy and https://policies.google.com/technologies/partner-sites
 
-## 3. Location Data
+We do not sell your personal information.
 
-The App requests a default latitude and longitude when querying the online FreeAstroAPI to provide accurate astrological timings. By default, this is hardcoded to a central location (Hyderabad, India). We do not currently ask for or track your device's precise GPS location.
+## Sharing
 
-## 4. Security
+If you use a share button, the app hands the text or picture you chose to the app you select (for example WhatsApp). That app's own privacy policy applies. We do not see or store what you share. A picture made for sharing is kept briefly in the app's temporary storage on your phone.
 
-We value your trust in using our App. The data you generate (like reminders) stays on your device. We use HTTPS for all necessary external network requests (like fetching the panchangam data). However, please remember that no method of transmission over the internet, or method of electronic storage, is 100% secure and reliable, and we cannot guarantee its absolute security.
+## Audio
 
-## 5. Changes to This Privacy Policy
+Mantra audio, where included, is played from files inside the app. The app does not record audio.
 
-We may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. We will notify you of any changes by posting the new Privacy Policy on this page. These changes are effective immediately after they are posted.
+## Children
 
-## 6. Contact Us
+The app is not directed to children under 13, and we do not knowingly collect personal information from children.
+
+## Your choices and rights
+
+Because we do not collect your personal information, there is nothing for us to delete or export. You control your data by deleting reminders, changing your settings, or uninstalling the app. For ads data held by Google, use your Google account's privacy controls and the ad choices above. If you have questions or want to ask about your data, write to the contact address above.
+
+## Security
+
+Data stays on your phone, protected by your phone's own security. No method of storage is perfectly secure, so please keep your phone locked.
+
+## Astrology and calculations notice
+
+Panchangam values are astronomical calculations and can differ by a few minutes from printed almanacs. Rituals, mantras and horoscope text are for general information and entertainment, are not advice, and traditions vary by region and family. Please confirm festival dates and muhurthams with your priest or a trusted printed panchangam.
+
+## Changes to this policy
+
+If we change this policy, we will post the new version at this address and update the effective date above. Continued use of the app after a change means you accept the updated policy.
+
+## Contact
 
 If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at:
 **[sreekanthgaddoju@gmail.com]**
