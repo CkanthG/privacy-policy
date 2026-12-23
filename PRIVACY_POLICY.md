@@ -1,6 +1,6 @@
 # Privacy Policy for Telugu Calendar
 
-**Effective date:** 9 December 2026
+**Effective date:** 12 December 2026
 **App:** Telugu Calendar (Android package `com.niha.telugucalendar`)
 **Contact:** [sreekanthgaddoju@gmail.com]
 
@@ -9,7 +9,7 @@ Telugu Calendar is a free Telugu calendar and panchangam app. This policy explai
 ## In short
 
 - The app has **no account, no sign-in and no server of ours**. We do not collect your name, phone number, email address or location.
-- The calendar, festival, Rahu Kalam, ritual, mantra and horoscope features all work **on your phone, without the internet**.
+- The calendar, festivals, Ekadashi and vratam dates, Rahu Kalam, ritual, mantra and horoscope features all work **on your phone, without the internet**. Festival dates are calculated on your phone, and the festival descriptions and mantra texts are stored inside the app.
 - What you enter (reminders, your place, your rashi) is **stored only on your phone**.
 - The app shows **ads from Google AdMob**. Google may collect certain device information to show ads. See "Advertising" below.
 
@@ -36,7 +36,7 @@ The app does not ask for access to your contacts, camera, microphone, photos or 
 
 ## Advertising
 
-The app shows ads through **Google AdMob**. AdMob may collect and use information such as your device's advertising ID, IP address, device and app information and ad interactions, to show and measure ads and to prevent fraud. We do not receive this information.
+The app shows ads through **Google AdMob**: banner ads (on the festivals page and the day page) and an ad that can appear when you leave a day page. AdMob may collect and use information such as your device's advertising ID, IP address, device and app information and ad interactions, to show and measure ads and to prevent fraud. We do not receive this information.
 
 - In regions that require it (for example the European Economic Area and the United Kingdom), the app asks for your consent before showing personalised ads, using Google's consent tool.
 - You can review or change your ad choices later in **Settings → Ad privacy choices** (where shown).
@@ -48,6 +48,10 @@ We do not sell your personal information.
 ## Sharing
 
 If you use a share button, the app hands the text or picture you chose to the app you select (for example WhatsApp). That app's own privacy policy applies. We do not see or store what you share. A picture made for sharing is kept briefly in the app's temporary storage on your phone.
+
+## Festivals and mantras
+
+Festival dates, the Festivals page and the mantra texts are produced on your phone from calculations and files inside the app. Nothing about which festival or mantra you open is sent to us. If you select and copy a mantra, the text goes to your phone's clipboard and to any app you paste it into.
 
 ## Audio
 
@@ -67,7 +71,7 @@ Data stays on your phone, protected by your phone's own security. No method of s
 
 ## Astrology and calculations notice
 
-Panchangam values are astronomical calculations and can differ by a few minutes from printed almanacs. Rituals, mantras and horoscope text are for general information and entertainment, are not advice, and traditions vary by region and family. Please confirm festival dates and muhurthams with your priest or a trusted printed panchangam.
+Panchangam values are astronomical calculations and can differ by a few minutes from printed almanacs. Festival dates, rituals, mantras and horoscope text are for general information and entertainment, are not advice, and traditions vary by region, family and almanac (for example, the day a festival is observed can differ by one day). Please confirm festival dates and muhurthams with your priest or a trusted printed panchangam.
 
 ## Changes to this policy
 
